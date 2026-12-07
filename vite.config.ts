@@ -5,8 +5,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  const projectDir = path.resolve(__dirname, 'web001');
-  const distDir = path.resolve(__dirname, 'dist');
+  const projectDir = path.resolve(import.meta.dirname, 'web001');
+  const distDir = path.resolve(import.meta.dirname, 'dist');
 
   return {
     root: projectDir,
