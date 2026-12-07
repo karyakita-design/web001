@@ -1,0 +1,6 @@
+{
+  "name": "VELD: Curated Modern Goods",
+  "description": "Contemporary editorial general e-commerce storefront featuring curated electronics, fashion, home architecture, accessories, lifestyle, sports, and skincare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
